@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Número Mágico - Harry Potter</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Pantalla de inicio -->
+  <div id="intro">
+    <!-- la imagen del sombrero seleccionador en la carpeta img -->
+    <img src="../img/SombreroSeleccionador.gif" alt="Sombrero Seleccionador">
+    <h1>Bienvenidos A Hogwarts</h1>
+    <h2> Magos, Sangres Sucias y Muggles</h2>
+    <p>¿Podrás Adivinar el Número Hechizado Antes De que Se Acabe el Tiempo?</p>
+    <button onclick="startGame()">Comenzar</button>
+  </div>
+
+  <!-- Juego -->
+  <div id="game">
+    <h1>¡Adivina el Número Hechizado!</h1>
+    <input type="number" id="guessInput" placeholder="Escribe tu Hechizo" min="1" max="100"> <!-- ingresar un número entre 1 y 100 -->
+    <button onclick="checkGuess()">Lanzar Hechizo</button>
+    <p id="message"></p>
+    <p id="timer">Tiempo: 60s</p>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
